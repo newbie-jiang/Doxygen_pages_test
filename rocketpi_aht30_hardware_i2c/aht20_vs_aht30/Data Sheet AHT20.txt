@@ -1,0 +1,448 @@
+www.aosong.com Version:V1.0—— May2021 1 / 16
+Product Summary
+As anewgenerationoftemperatureandhumiditysensors,AHT20setsanewstandardinterms ofsizeandperformance:
+a two-row ﬂat pinless SMD packagesuitablefor reﬂow soldering,bottom face3x3mm,height 1.0mm.Thesensor outputs
+calibrateddigitalsignalsinstandardIICformat.
+AHT20 is equipped with a newly designed ASIC dedicated chip, an improved MEMS semiconductor capacitive humidity
+sensor element and a standard on-chip temperature sensor element. Its performance has been greatly improvedor even
+exceeded the reliability level of the previous generation of sensors. A generation of temperature and humidity sensors
+havebeenimprovedtomaketheirperformancemorestableinharshenvironments.
+Each sensor is calibrated and tested, and the product lot number is printed on the surface of the product. Due to
+improvements and miniaturization of the sensor, it is more cost-eﬀective, and ultimately all devices will beneﬁt from
+cutting-edgeenergy-savingoperationmodes.
+Data Sheet AHT20
+HumidityandTemperatureSensor
+• Fullcalibration
+• Digitaloutput,I2Cinterface
+• Excellentlong-term stability
+• SMDpackagesuitableforreﬂowsoldering
+• Quickresponseandstronganti-jammingcapability
+1 Product Description
+The AHT20 can be widely used in consumer electronics, medical, automotive, industrial, meteorological
+and other fields, such as: HVAC, dehumidifiers and refrigerators and other home appliances, testing and
+testing equipment and other related temperature and humidity detection and control products.
+Fig ure 1. AHT20 Sensor Package Diagram (Unit: mm Tolerance: ±0.1 mm).
+
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+2 / 16
+2 Sensor Specifications
+Relative Humidity
+Table 1. Humiditycharacteristicstable.
+Temperature
+Table 2. TemperatureCharacteristic table
+.
+Figure 2. Typicalandmaximumerrorinrelative humidityat 25°C Figure 3. Typicaland maximumtemperatureerrors.
+Parameter condition min typical max unit
+resolution Typical - 0.024 - %RH
+Accuracy error1 Typical - ±2 - %RH
+max SeeFigure2 - %RH
+repeatable - - ±0.1 - %RH
+hysteresis - - ±1 - %RH
+nonlinear - - <0.1 - %RH
+Response time2 τ63% - 8 - s
+Scopeofwork Extended3 0 - 100 %RH
+Prolonged Drift4 - - <1 - %RH /yr
+Parameter condition min typical max unit
+resolution Typical - 0.01 - ℃
+Accuracy
+Error1
+Typical - ±0.3 - ℃
+max See Figure3 - ℃
+repeatable - - ±0.1 - ℃
+hysteresis - - ±0.1 - ℃
+Response time6 τ63% 5 30 S
+Scope ofwork Extended3 -40 - 85 ℃
+ProlongedDrift - - <0.1 - ℃/yr
+
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+3 / 16
+Electrical Speciﬁcations Package Information
+Table 3. Electricalcharacteristics. Table 4. Package
+3 Expansion Performance
+3.1 Operating Conditions
+The sensor has stable performance within the recommended working range, as shown in Figure 4. Long-term
+exposure to conditions outside the normal range, especially when the humidity is> 80%, may cause temporary
+signal drift (drift + 3% RH after 60 hours). After returning to normal working conditions, the sensor will slowly self-
+recover to the calibration state. Refer to "Recovery Processing" in section 4.3 to speed up the recovery process.
+Long-termuseunder abnormal conditions will acceleratetheaging oftheproduct.
+Figure 4. Working conditions
+1. This accuracy is based on the sensor's test accuracy at a supply voltage of 3.3Vat 25°C when tested at the factory. This value
+doesnot includehysteresis andnon-linearityandappliesonly tonon-condensingconditions.
+2. Timerequiredtoachieve63%ﬁrst-orderresponseat25°Cand 1m/sairﬂow.
+3. Normal operating range: 0-80%RH, beyond this range, there will be deviation in the sensor reading (after 60hours in 90%RH
+humidity,drift>3%RH).
+4. If there are volatile solvents, tapes with pungent odors , adhesives, and packaging materials around the sensor, the readings may
+shift.Fordetails,pleaserefertotherelevantdocuments.
+5. Theminimum and maximum values for supply current and powerconsumption are based onVCC = 3.3Vand T< 60°C.The mean
+valueisthe valueofonemeasurementtakenineverytwoseconds.
+6. The response time depends on the thermal conductivity of the sensor substrate.
+
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+4 / 16
+3.2 RH Accuracy at Different Temperatures
+Figure2defines theRHaccuracy at25°C, andFigure 5shows thetypical humidityerrorfor othertemperature
+ranges.
+Figure 5. The typical error of humidity in the range of 0~80°C, unit: (%RH)
+Please note: The above error is the typical error (excluding hysteresis) of the reference instrument test with a high-precision
+dew point meter.
+3.3 Electrical Characteristics
+ThepowerconsumptiongiveninTable3is relatedtotemperatureandsupply voltageVDD.Refer toFigures 6and
+7 for power consumption estimation. Please note that the curves in Figures 6 and 7 are typical natural
+characteristics,andtheremaybedeviations.
+Figure 6.Typicalsupply currentvs.temperaturecurve (sleepmode)when VDD=3.3V.
+Please notethat thereis adeviationof approximately±25%betweenthese dataandthedisplayed value.
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+5 / 16
+Figure 7 Therelationshipbetweentypical supply currentandsupplyvoltageat 25℃Curve(sleepmode),please
+notethat thedeviation ofthesedatafromthedisplayed valuemayreach±50%ofthe displayed value.At60℃,thecoefficient
+is about15(Comparedwith table2)
+4 Applications
+4.1 Welding Instructions
+SMD I/O pads are made of copper lead frame plane substrates, except these pads are exposed and are used for
+mechanical and circuit connections. For use, both I/O pads and bare pads need to be soldered to the PCB. To
+prevent oxidation and optimize welding, the solder joints at the bottom of the sensor are coated with Ni/Au. On the
+PCB, the length of the I/O contact surface should be 0.2-0.3mm larger than the sensor's I/O sealing pad, and the
+widthshouldbe0.1-0.2mm largerthanthesealingpad.Thepartneartheinnersideshouldmatchtheshapeofthe
+I/Opad,andtheratioofthepinwidthtotheSMDsealingpadwidthshouldbe1:1,asshowninFigure8.
+For mesh and solder layer designs, it is recommended to use copper foil defined pads (SMD) with openings in the
+solder layer larger than the metal pads. For SMD pads, if the gap between the copper foil pads and the solder
+resistance layer is 60μm-75μm, the size of the solder resistance layer opening should be greater than the size of
+the pad 120μm-150μm.The square portion of the sealing pad shall match the corresponding square solder mask
+openingtoensurethatthereissufficientsoldermaskarea(especially atthecorners)topreventsolderintersecting.
+Eachpadshallhaveitsownsolderlayeropeningtoformanetworkofsolderlayersaroundadjacentpads.
+Figure 8. RecommendedsensorPCB designsize (unit:
+mm),theouterdottedlineisthe externalsizeoftheSMD
+package.
+Forsolderprinting,lasercuttingstainlesssteelmeshwith electronic polishingtrapezoidalwallisrecommended,
+withrecommendedthicknessof0.125mm.Thesteelmeshsizeofthepadshouldbe0.1mmlongerthanPCBpad
+andplaced0.1mmawayfromthepackagingcenter.Steelmeshwithbarepadsmustcover70%-90%ofthepad
+area-thatis,thecentralpositionoftheheatdissipationareareaches1.4mmx2.3mm.
+DuetothelowSMDmounting,itisrecommendedtouseno-cleaningtype3solderstinandtopurifyitwithnitrogen
+duringreflux.
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+6 / 16
+Figure 9. JEDEC Standard weldingprocedurediagram.Tp<=260°C，tp<30sec,lead-freewelding. TL<220°C，tl<150sec,
+Therateoftemperatureriseandfall duringweldingshall be<5°C/sec
+Sensorcanbeweldedthroughstandardreflowfurnace.The sensor fullymeetstheIPC/JEDECJ-STD-020D
+weldingstandard.Thecontacttimeshouldbelessthan30secondsatthehighest260℃(seeFig.9)andthe
+ultimateweldingtemperaturethatthesensorcanwithstandis260℃，soitisrecommendedtouselow
+temperature180℃whenreflowsoldering.
+Note: After reflow welding, the sensor should be stored at room temperature of 25℃ and relative humidity greater
+than 75%RH for 12~72 hours, or placed at temperature of 60℃~85℃ and relative humidity greater than 85%RH
+for 2~6 hours, to ensure the rehydration of the polymer , otherwise it will lead to sensor reading drift. Using low
+temperaturereflow(e.g.180℃)canreducehydrationtime.
+Don'tnotusethesensorincorrosivegasorcondensedwater.
+4..2 Storage Conditions and Operating Instructions
+The humidity sensitivity level (MSL) is 1, according to the IPC/JEDEC J-STD-020 standard. Therefore, it is
+recommendedtouseitwithinoneyearaftershipment.
+Thetemperature andhumidity sensor is not an ordinary electronic componentand needs tobe carefully protected.
+Users must pay attention to this point.Long-term exposure to high concentrations of chemical vapor will cause the
+sensor's readings to drift. Therefore, it is recommended to store the sensor in the original packaging including a
+sealed ESD bag, and meet the following conditions: temperature range 10℃-50℃ (within a limited time 0-85℃);
+humidity 20-60%RH (without ESD package) sensor). For those sensors that have been removed from the original
+packaging,werecommendstoringtheminanantistaticbagmadeofPET/AL/CPEcontainingmetal.
+During production and transportation, the sensor should avoid contact with high concentrations of chemical
+solvents and long-term exposure. Avoid contact with volatile glues, tapes, stickers or volatile packaging materials,
+suchasfoamfoilsandfoammaterialsWait.Theproductionareashouldbewellventilated.
+4.3 Recovery Processing
+As mentioned above, the readings can drift if the sensor is exposed to extreme operating conditions or chemical
+vapors. It can be restored to the calibration state by the following processing. If the humidity is high, take drying
+measures:keepitat60-85℃ and<5%RHfor2-10hoursuntilrecovery;Ifthehumidityislow,itcanberehydrated.
+RefertoSection4.1forreflowsolderingafterrehydrationtreatment.
+4.4 Temperature Effect
+The relative humidity of gases depends largely on temperature. Therefore, when measuring humidity, all sensors
+measuring the same humidity should work at the same temperature as possible. When testing, it is necessary to
+ensurethatthesametemperature,andthencomparethehumidityreadings.
+Ifthesensorandtheheating-proneelectroniccomponentsareplacedonthesameprintingcircuitboard,measures
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+7 / 16
+shouldbetakentominimizetheeffectofheattransferasfaraspossibleinthedesignofthecircuit.
+For example, to maintain good ventilation of the shell, the copper coating of AHT20 and other parts of the printed
+circuitboardshouldbeassmallestaspossible,orleaveagapbetweenthem.(SeeFig.10)
+Figure 10 Thetopview ofAHT20printedcircuitboard,thedesignofthemilling slitis addedinthefigure,Theheattransfer
+canbereducedtoa minimum.
+In addition, when the measurement frequency is too high, the temperature of the sensor itself will rise and affect
+the measurement accuracy. In order to ensure that its own temperature rise is low by 0.1℃, it is recommended
+that the IIC frequency should be between 10K and 400KHz during measurement, and should not be too high, and
+thedatacollectioncycleshouldbegreaterthan1second/time.
+4.5 Product application scenario design
+Inproductdesign,thesensorhasfollowingcharacteristics:
+1)Sensorisinfullcontactwiththeoutsideair
+Housing
+PCB
+Figure 11. Suitable windows ontheenclosureprovidegood accesstoenvironmentalmeasurementsand allowforgreater
+airexchange.
+2) Thesensoriscompletelyisolatedfromtheairnsidethehousing
+Housing
+PCB
+Figure 12. Thesensoris isolatedfromtheairinsidethe housing,
+whichminimizes theimpactof theairinside thehousingonthe
+sensor.
+3) Smallmeasurementdeadzonearoundthesensor
+Housing
+PCB
+Figure 13. Small measurementdeadzone helpsthesensorto
+quicklyandcomprehensively detectenvironmentalchanges.
+4) Thesensorisisolatedfromtheheat
+
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+8 / 16
+Figure 14. Thesensor isisolated fromtheinternalheat sourceto
+minimizethe effectofinternalheatonsensor.
+5) Thesensorpowersupplycanbecontrolled
+Inordertoimprovethestabilityofthesystem,thefollowingpowersupplycontrollableschemeisprovided:
+Figure 15.Typical applicationcircuit.
+Note:1.ThepowersupplyvoltagerangeofthehostMCUtothesensoris2.2~5.5V.
+2.Whenthesensorisjustpoweredon,MCUgivesprioritytoVDDpowersupply,andSCLandSDAhigh
+levelscanbesetafter5ms.
+3.TheVDDofthesensorshallbesupplementedwithRCfilteringcircuit,asshowninthefigureR1andC1.
+6)ThewiringrulesofthesensoronthePCB
+Inordertoimprovethereliabilityofthesensor,thelayoutofthecircuitboardshouldbeavoidedinthebottomof
+thesensorwiringorcopperdesign.
+4.6 Materials for Sealing and Encapsulation
+Many materials absorb moisture and will act as a buffer, which will increase response time and lag. Therefore, the
+materials around the sensor should be carefully selected. The recommended materials are: metal materials, LCP,
+POM(Delrin),PTFE(Teflon),PE,PEEK,PP,PB,PPS,PSU,PVDF,PVF.
+Material used for sealing and bonding (conservative recommendation): It is recommended to use epoxy resin to
+encapsulate electronic components, or silicone resin. The gases released by these materials may also contaminate
+AHT20 (see 4.2). Therefore, the sensor should be assembled last, and placed in a well-ventilated place, or dried for
+24hoursinanenvironmentof>50℃,soastoreleasethepollutedgasbeforepackaging.
+4.7 Wiring Rules and Signal Integrity
+If the SCL and SDA signal lines are parallel and very close to each other, it may cause signal crosstalk and
+communication failure. The solution is to place VDD and/or GND between the two signal lines, separate the signal
+lines,anduseshieldedcables.Inaddition,reduce
+SCL frequency may also improve the integrity of signal transmission. A 10uF decoupling capacitor must be added
+betweenthepower supply pins (VDD, GND) for filtering.This capacitor shouldbeas closeas possibleto thesensor.
+Seethenextchapter.
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+9 / 16
+5 Interface Definition
+Table 5. Sensor pindistribution(topview)
+5.1 Power Pin (VDD, GND)
+The power supply range of the sensor is 2.2-5.5V. A decoupling capacitor of 10uF must be added between VDD
+andGNDtoplayafiltering role.VDDisbetterthanSDAandSCLpoweronorsynchronouspoweron,toavoidthe
+signalline(SCL/SDA)leakagecurrentintothechip,resultinginpoweronthechipinthenon-workingstate.
+5.2 Serial Clock SCL
+The serial clock is used to synchronize the communication between the microprocessor and sensor. Since the
+interfacecontainscompletelystaticlogic,thereisnominimumSCLfrequency.
+5.3 Serial Data SDA
+SDA pins are used for data input and output of the sensor. The SDA is effective on the rising edge of the serial
+clockSCLwhensendingcommandstothesensor,andtheSDAmustremainstablewhentheSCLisathighlevels.
+AftertheSCLfallingedge,theSDAvaluecanbechanged.Toensurecommunicationsecurity,theeffectivetimeof
+SDA should be extended to TSU and THO before the rising edge of SCL, and after the falling edge of SCL - refer
+to Figure 17.When reading data from the sensor, the SDA is effective after the SCL is low (TV) and remains until
+thefallingedgeofthenextSCL.
+Figure 16.Typicalapplication circuit
+Note:
+1.Thepull-up voltageofSCL andSDAmust bepoweredby VDD, andthepowersupply voltagerangeis2.2~5.5V;
+2.Add10μFdecoupling capacitorbetweenVDD andGND
+3. In order to ensure that the sensor is not disturbed by the circuit, please add filter circuit to the VDD, such as R1 and C1 on
+thetypical circuit.
+To avoid conflict of signal, the microprocessor (MCU) must be driven SDA and SCL only at low level, need an
+external pull-up resistors (forexample:2.0 ~ 4.7K Ω) will liftthe signals tohigh level,pull-upresistance may have
+often included in a microprocessor I/O circuits. Refer to Tables 7 and 8 for detailed information on sensor
+input/outputcharacteristics.
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+10 / 16
+6 Electrical Characteristics
+6.1 Absolute Maximum Ratings
+The electric specifications of sensor are defined in Table 2.The absolute maximum ratings given in Table 6 are
+only stress ratings and to provide more information. Under such conditions, it is not advisable for the device to
+perform functional operation. Exposure to absolute maximum rating or a long time may affect the reliability of the
+sensor.
+parameters Min Max Unit
+VDDto GND -0.3 5.5 V
+DigitalI/OPins
+(SDA,SCL)toGND -0.3 VCC+0.3 V
+Inputcurrentperpin -10 10 mA
+Table 6. Absolute maximumelectrical ratings
+ESD electrostatic discharge conforms to JEDECJESD22-A114 standard (human body model ±4kV),
+JEDECJESD22-A115 (machine model ±200V). If the test condition exceeds the nominal limit index, the sensor
+needstoaddanadditionalprotectioncircuit.
+6.2 Input /Output Characteristics
+Electrical characteristics, such as power consumption, input and output high and low voltages, etc., depend on the
+power supply voltage. In order to make the sensor communication smooth, it is very important to ensure that the
+signaldesignisstrictlylimitedtotherangegiveninTable7,8andFigure9.
+Table 7. DC characteristics ofdigitalinputandoutputpads, ifthereisnospecial statementVDD=2.2Vto5.5VT=-40°Cto85°C
+Figure 17.Timingdiagramofdigital input/output
+parameters conditions Min typical Max unit
+LowoutputVoltage VOL VDD=3.3V,
+-4mA<IOL<0mA 0 - 0.4 V
+High output Voltage
+VOH 70%VDD - VDD V
+Outputsink
+currentIOL - - -4 mA
+LowoutputVoltage VIL 0 - 30%VDD V
+HighoutputVoltage VIH 70%VDD - VDD V
+InputCurrent VDD=5.5V,VIN=0Vto5.5V - - ±1 uA
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+11 / 16
+Theabbreviations areexplainedinTable8.ThethickerSDA lineis controlledby thesensor,andtheordinary SDA
+line is controlled by the single-chip microcomputer. Please note that the SDA valid read time is triggered by the
+fallingedgeofthepreviousconversion.
+Table 8.Timingcharacteristicsof I²C fastmodedigitalInputs/outputs.
+Themeaningisshown inFigure17Unless otherwisenoted.
+7 Sensor Communication
+Sensor uses standard I²C protocol for communication. For information about the I²C protocol other than the
+following chapters, please refer to the following website: www.aosong.com provides a sample program for
+reference.
+7.1 Start the Sensor
+The first step is to power up the sensor with the selected VDD supply voltage (range between 2.2V and 5.5V).
+After power-on, the sensor needs ≥100ms time (SCL is high at this time) to reach the idle state and it is ready to
+receivecommandssentbythehost(MCU).
+7.2 Start/Stop Sequence
+Each transmission sequence starts with the Start state and ends with the Stop state, as shown in Figure 18 and
+Figure19.
+Figure 18.Starttransmission status(S)
+When SCL is high, SDA is converted from high to low. The start state is a special bus state controlled by the
+master, indicating the start of the slave transfer (after Start, the BUS bus is generally considered to be in a busy
+state)
+Figure 19.Stoptransmission state(P)
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+12 / 16
+When SCL is high, the SDA line changes from low to high. The stop state is a special bus state controlled by
+the master, indicating the end of the slave transmission (after Stop, the BUS bus is generally considered to be
+inanidlestate).
+7.3 Send Command
+After the transmission is started, the first byte of I²C that is subsequently transmitted includes the 7-bit I²C device
+address 0x38 and a SDA direction bit x (read R: ‘1’, write W: ‘0’). After the 8th falling edge of the SCL clock, pull
+down the SDA pin (ACK bit) to indicate that the sensor data is received normally. After sending the measurement
+command0xAC,theMCUmustwaituntilthemeasurementiscompleted.
+Bits Significance Description
+Bit [7] Busy indication 1-Equipment isbusy,in measurementmode
+0-Equipment isidle, inhibernationstate
+Bit [6:5] Retain Retain
+Bit [4] Retain Retain
+Bit [3] CAL Enable 1- Calibrated
+0- Uncalibrated
+Bit [2:0] Retain Retain
+Table 9.Status bitdescription
+7.4 Sensor Reading Process
+1. After power-on, wait for ≥100ms Before reading the temperature and humidity value, get a byte of status word
+by sending 0x71. If the status word and 0x18 are not equal to 0x18, initialize the 0x1B, 0x1C, 0x1E registers,
+detailsPleaserefertoourofficialwebsiteroutinefortheinitializationprocess;iftheyareequal, proceedtothenext
+step.
+2.Wait10mstosendthe0xACcommand(triggermeasurement).Thiscommandparameterhastwobytes,thefirst
+byteis0x33,andthesecondbyteis0x00.
+3. Wait 80ms for the measurement to be completed, if the read status word Bit[7] is 0, it means the measurement
+iscompleted,andthensixbytescanbereadcontinuously;otherwise,continuetowait.
+4. After receiving six bytes, the next byte is CRC check data, which the user can read as needed. If the receiver
+needsCRC check,itwill sendanACK replyafter receivingthesixth byte,otherwiseitwill senda NACK reply.The
+initialvalueofCRCis0xFF,andtheCRC8checkpolynomialis:
+CRC[7:0]=1+X4+X5+X8
+5.Calculatethetemperatureandhumidityvalue
+Note: The calibration status check in the first step only needs to be checked when the power is turned on.No
+operationisrequiredduringtheacquisitionprocess.
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+13 / 16
+Triggermeasurementdata
+Readtemperatureandhumiditydata
+Note: The sensor needs time to collect. After the host sends a measurement command (0xAC), delay more than 80
+milliseconds before readingthe converted data and judging whether the returned status bit is normal. Ifthe status bit [Bit7] is 0,
+it means that the data can be read normally. When it is 1, the sensor is busy, and the host needs to wait for the data
+processingtocomplete.
+8 Signal Conversion
+8.1 Relative Humidity Conversion
+TherelativehumidityRH canbecalculatedaccordingtotherelativehumiditysignal SRH outputbySDA throughthe
+followingformula(theresultisexpressedin%RH):
+%100*)2
+S([%]RH 20
+RH
+8.2 Temperature Conversion
+The temperature T can be calculated by substituting the temperature output signal ST into the following formula:
+(Theresultisexpressedintemperature℃):
+50-200*2
+S][T 20
+T ）（℃ 
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+14 / 16
+9 Environmental Stability
+If the sensor is used in equipment or machinery, make sure that the sensor used for measurement and the sensor
+used for reference sense the same temperature and humidity. If the sensor is placed in the equipment, the
+response time will be prolonged, so ensure that sufficient measurement time is reserved in the program design.
+The sensor is based on Austrian Song temperature and humidity sensor corporate standards are tested. The
+performance of the sensor under other test conditions is not guaranteed and cannot be used as a part of the
+sensor'sperformance.Especiallyforspecificoccasionsrequiredbyusers,nopromisesaremade.
+9.1 Tracking Information
+Allsensorshavelaserlabelsontheirsurfaces.SeeFigure20.
+Figure 20. Sensorlasermarking.
+ThelabelonthecartonisshowninFigure15,andprovidesothertrackinginformation.
+Alabelisalsoattachedtothetape,asshowninFigure21,andothertraceinformationisprovided.
+Figure 21. Labelonthetape.
+9.2 Transport packaging
+Sensoris packagedin tapeandreel,sealed inan antistatic ESD bag.The standardpackaging sizeis 5000sheets
+per roll. For sensor packaging, the 440mm (Approximately 55 sensor capacity) and the front 200mm
+(Approximately30sensorcapacity)partofeachreelisempty.
+ThepackagingdiagramwithsensorpositioningisshowninFigure22.Thereelisplacedinananti-staticpocket
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+15 / 16
+Figure 22. Packagetapeandsensorlocation diagram.
+www.aosong.com Version:V1.0—— May2021
+AHT20DataSheet
+16 / 16
+Important Notices
+Warning, Personal Injury
+Do not apply this product to safety protection devices or
+emergency stop equipment, and any other applications
+that may cause personal injury due to the product's failure.
+Do not use this product unless there is a special purpose
+or use authorization. Refer to the product data sheet and
+application guide before installing, handling, using or
+maintaining the product. Failure to follow this
+recommendation may result in death and serious personal
+injury.
+If the buyer intends to purchase or use Aosong’s products
+without obtaining any application licenses and
+authorizations, the buyer will bear all the compensation for
+personal injury and death arising therefrom, and exempt
+Aosong’s managers and employees and affiliated
+subsidiaries from this , Agents, distributors, etc. may incur
+any claims, including: various costs, compensation fees,
+attorneyfees, etc.
+ESD Protection
+Due to the inherent design of the component, it is sensitive
+to static electricity. In order to prevent the damage caused
+by static electricity or reduce the performance of the
+product, please take necessary anti-static measures when
+usingthisproduct.
+Quality Assurance
+The company provides a 12-month (1 year) quality
+guarantee (calculated from the date of shipment) to direct
+purchasers of its products, based on the technical
+specifications in the product data manual published by
+Aosong. If the product is proved to be defective during the
+warranty period, the company will provide free repair or
+replacement.Usersneedtosatisfythefollowingconditions:
+ Notify our company in writing within 14 days after the
+defectisfound.
+ The defect of this product will help to find out the
+deficiency in design, material and technology of our
+product.
+ The product should be sent back to our company at
+thebuyer’sexpense.
+ Theproduct shouldbewithin thewarrantyperiod.
+The company is only responsible for products that are
+defective when used in applications that meet the technical
+conditions of the product. The company does not make any
+guarantees, guarantees or written statements about the
+application of its products in those special applications. At
+the same time, the company does not make any promises
+about the reliability of its products when applied to products
+orcircuits.
+This manual may be changed at any time without
+notice.
+Copyright® 2021,ASAIR®

@@ -1,0 +1,30 @@
+PROJECT_NAME           = "RocketPi AHT30 BSP"
+PROJECT_BRIEF          = "Hardware test harness for the AHT30 sensor"
+OUTPUT_DIRECTORY       = docs
+FULL_PATH_NAMES        = NO
+STRIP_FROM_PATH        = rocketpi_aht30_hardware_i2c
+JAVADOC_AUTOBRIEF      = YES
+QT_AUTOBRIEF           = YES
+TAB_SIZE               = 4
+OPTIMIZE_OUTPUT_FOR_C  = YES
+MARKDOWN_SUPPORT       = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_MAN           = NO
+GENERATE_XML           = NO
+SOURCE_BROWSER         = YES
+INLINE_SOURCE          = YES
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+EXTRACT_PRIVATE        = NO
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = NO
+WARN_IF_DOC_ERROR      = YES
+INPUT                  = rocketpi_aht30_hardware_i2c
+FILE_PATTERNS          = *.c \
+                         *.h
+EXCLUDE_PATTERNS       = */build/* \
+                         */cmake-build*/* \
+                         */.git/* \
+                         */docs/*
