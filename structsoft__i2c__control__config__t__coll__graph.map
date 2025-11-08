@@ -1,0 +1,7 @@
+<map id="soft_i2c_control_config_t" name="soft_i2c_control_config_t">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,181,188,207"/>
+<area shape="rect" id="Node000002" href="$structsoft__i2c__port__t.html" title=" " alt="" coords="38,93,155,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,133,99,181,94,181,94,133"/>
+<area shape="rect" id="Node000003" href="$structsoft__i2c__port__ops.html" title=" " alt="" coords="29,5,164,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,45,99,93,94,93,94,45"/>
+</map>

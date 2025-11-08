@@ -1,0 +1,13 @@
+<map id="__UART_HandleTypeDef" name="__UART_HandleTypeDef">
+<area shape="rect" id="Node000001" title="UART handle Structure definition." alt="" coords="137,196,315,221"/>
+<area shape="rect" id="Node000002" href="$structUSART__TypeDef.html" title="Universal Synchronous Asynchronous Receiver Transmitter." alt="" coords="5,93,132,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,125,162,170,205,194,202,198,159,174,93,129"/>
+<area shape="rect" id="Node000003" href="$structUART__InitTypeDef.html" title="UART Init Structure definition." alt="" coords="157,93,295,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="229,133,229,196,223,196,223,133"/>
+<area shape="rect" id="Node000004" href="$struct____DMA__HandleTypeDef.html" title="DMA handle Structure definition." alt="" coords="319,93,493,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="375,128,248,198,245,194,372,123"/>
+<area shape="rect" id="Node000005" href="$structDMA__Stream__TypeDef.html" title="DMA Controller." alt="" coords="236,5,403,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="342,38,396,91,392,95,339,42"/>
+<area shape="rect" id="Node000006" href="$structDMA__InitTypeDef.html" title="DMA Configuration Structure definition." alt="" coords="427,5,561,31"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="474,42,420,95,416,91,471,38"/>
+</map>

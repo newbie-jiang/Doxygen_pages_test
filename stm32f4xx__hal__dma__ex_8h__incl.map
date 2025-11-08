@@ -1,0 +1,11 @@
+<map id="stm32f4xx_hal_dma_ex.h" name="stm32f4xx_hal_dma_ex.h">
+<area shape="rect" id="Node000001" title="Header file of DMA HAL extension module." alt="" coords="138,5,329,31"/>
+<area shape="rect" id="Node000002" href="$stm32f4xx__hal__def_8h.html" title="This file contains HAL common defines, enumeration, macros and structures definitions." alt="" coords="154,79,313,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="236,31,236,65,231,65,231,31"/>
+<area shape="rect" id="Node000003" href="$stm32f4xx_8h.html" title="CMSIS STM32F4xx Device Peripheral Access Layer Header File." alt="" coords="5,152,109,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="206,106,100,149,98,144,204,102"/>
+<area shape="rect" id="Node000004" href="$stm32__hal__legacy_8h.html" title="This file contains aliases definition for the STM32Cube HAL constants macros and functions maintained..." alt="" coords="133,152,333,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="236,104,236,138,231,138,231,104"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="357,152,432,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="260,102,357,144,355,149,258,106"/>
+</map>

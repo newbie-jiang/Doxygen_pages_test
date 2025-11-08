@@ -1,0 +1,5 @@
+<map id="Debug Control Block" name="Debug Control Block">
+<area shape="rect" id="Node000002" href="$group__CMSIS__CoreDebug.html" title="Type definitions for the Core Debug Registers." alt="" coords="5,5,168,45"/>
+<area shape="rect" id="Node000001" title="Type definitions for the Debug Control Block Registers." alt="" coords="216,13,371,38"/>
+<area shape="rect" id="Node000003" href="$group__CMSIS__DIB.html" title="Type definitions for the Debug Identification Block Registers." alt="" coords="419,5,572,45"/>
+</map>

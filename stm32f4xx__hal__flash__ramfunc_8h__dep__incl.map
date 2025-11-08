@@ -1,0 +1,72 @@
+<map id="stm32f4xx_hal_flash_ramfunc.h" name="stm32f4xx_hal_flash_ramfunc.h">
+<area shape="rect" id="Node000001" title="Header file of FLASH RAMFUNC driver." alt="" coords="1805,5,1963,45"/>
+<area shape="rect" id="Node000002" href="$stm32f4xx__hal__flash_8h.html" title="Header file of FLASH HAL module." alt="" coords="1799,93,1969,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1887,59,1887,93,1881,93,1881,59"/>
+<area shape="rect" id="Node000003" href="$stm32f4xx__hal__conf_8h.html" title=" " alt="" coords="1801,167,1967,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1887,132,1887,167,1881,167,1881,132"/>
+<area shape="rect" id="Node000004" href="$stm32f4xx__hal_8h.html" title="This file contains all the functions prototypes for the HAL module driver." alt="" coords="1819,240,1949,265"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1887,206,1887,240,1881,240,1881,206"/>
+<area shape="rect" id="Node000005" href="$main_8h.html" title=": Header for main.c file." alt="" coords="357,321,424,346"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1805,256,1517,257,1121,264,916,271,725,282,560,297,437,316,415,323,413,318,435,311,560,291,724,277,916,266,1121,259,1517,252,1805,251"/>
+<area shape="rect" id="Node000019" href="$stm32f4xx__hal_8c.html" title="HAL module driver. This is the common part of the HAL initialization." alt="" coords="448,321,579,346"/>
+<area shape="poly" id="edge21_Node000004_Node000019" title=" " alt="" coords="1805,258,1195,277,846,294,701,304,591,316,555,323,553,318,590,311,700,299,846,288,1195,271,1805,253"/>
+<area shape="rect" id="Node000020" href="$stm32f4xx__hal__cortex_8c.html" title="CORTEX HAL module driver. This file provides firmware functions to manage the following functionaliti..." alt="" coords="603,321,781,346"/>
+<area shape="poly" id="edge22_Node000004_Node000020" title=" " alt="" coords="1805,258,1624,262,1373,271,1086,289,795,316,748,323,747,318,794,311,1086,283,1373,266,1624,256,1804,252"/>
+<area shape="rect" id="Node000021" href="$stm32f4xx__hal__dma_8c.html" title="DMA HAL module driver." alt="" coords="806,321,973,346"/>
+<area shape="poly" id="edge23_Node000004_Node000021" title=" " alt="" coords="1805,259,1449,274,1219,291,986,316,942,323,941,318,985,311,1218,286,1449,269,1805,253"/>
+<area shape="rect" id="Node000022" href="$stm32f4xx__hal__dma__ex_8c.html" title="DMA Extension HAL module driver This file provides firmware functions to manage the following functio..." alt="" coords="997,321,1187,346"/>
+<area shape="poly" id="edge24_Node000004_Node000022" title=" " alt="" coords="1805,261,1536,281,1368,296,1199,316,1152,323,1151,318,1198,311,1368,291,1536,276,1805,256"/>
+<area shape="rect" id="Node000023" href="$stm32f4xx__hal__exti_8c.html" title="EXTI HAL module driver. This file provides firmware functions to manage the following functionalities..." alt="" coords="1211,321,1373,346"/>
+<area shape="poly" id="edge25_Node000004_Node000023" title=" " alt="" coords="1805,264,1614,285,1386,316,1346,323,1345,318,1385,311,1613,280,1805,259"/>
+<area shape="rect" id="Node000024" href="$stm32f4xx__hal__flash_8c.html" title="FLASH HAL module driver. This file provides firmware functions to manage the following functionalitie..." alt="" coords="1397,321,1565,346"/>
+<area shape="poly" id="edge26_Node000004_Node000024" title=" " alt="" coords="1812,271,1540,323,1539,318,1811,265"/>
+<area shape="rect" id="Node000025" href="$stm32f4xx__hal__flash__ex_8c.html" title="Extended FLASH HAL module driver. This file provides firmware functions to manage the following funct..." alt="" coords="1590,321,1781,346"/>
+<area shape="poly" id="edge27_Node000004_Node000025" title=" " alt="" coords="1843,273,1715,323,1713,318,1841,268"/>
+<area shape="rect" id="Node000026" href="$stm32f4xx__hal__flash__ramfunc_8c.html" title="FLASH RAMFUNC module driver. This file provides a FLASH firmware functions which should be executed f..." alt="" coords="1805,313,1963,353"/>
+<area shape="poly" id="edge28_Node000004_Node000026" title=" " alt="" coords="1887,279,1887,313,1881,313,1881,279"/>
+<area shape="rect" id="Node000027" href="$stm32f4xx__hal__gpio_8c.html" title="GPIO HAL module driver. This file provides firmware functions to manage the following functionalities..." alt="" coords="1987,321,2152,346"/>
+<area shape="poly" id="edge29_Node000004_Node000027" title=" " alt="" coords="1924,268,2043,318,2041,323,1922,273"/>
+<area shape="rect" id="Node000028" href="$stm32f4xx__hal__i2c_8c.html" title="I2C HAL module driver. This file provides firmware functions to manage the following functionalities ..." alt="" coords="2177,321,2333,346"/>
+<area shape="poly" id="edge30_Node000004_Node000028" title=" " alt="" coords="1952,266,2201,318,2200,323,1951,271"/>
+<area shape="rect" id="Node000029" href="$stm32f4xx__hal__i2c__ex_8c.html" title="I2C Extension HAL module driver. This file provides firmware functions to manage the following functi..." alt="" coords="2357,321,2536,346"/>
+<area shape="poly" id="edge31_Node000004_Node000029" title=" " alt="" coords="1963,260,2139,282,2346,311,2388,318,2387,323,2345,316,2138,287,1963,266"/>
+<area shape="rect" id="Node000030" href="$stm32f4xx__hal__pwr_8c.html" title="PWR HAL module driver. This file provides firmware functions to manage the following functionalities ..." alt="" coords="2560,321,2720,346"/>
+<area shape="poly" id="edge32_Node000004_Node000030" title=" " alt="" coords="1963,256,2224,274,2386,290,2548,311,2590,318,2589,323,2548,316,2385,295,2223,280,1963,261"/>
+<area shape="rect" id="Node000031" href="$stm32f4xx__hal__pwr__ex_8c.html" title="Extended PWR HAL module driver. This file provides firmware functions to manage the following functio..." alt="" coords="2744,321,2928,346"/>
+<area shape="poly" id="edge33_Node000004_Node000031" title=" " alt="" coords="1963,254,2299,271,2514,288,2732,311,2779,318,2779,323,2732,316,2514,293,2298,277,1963,259"/>
+<area shape="rect" id="Node000032" href="$stm32f4xx__hal__rcc_8c.html" title="RCC HAL module driver. This file provides firmware functions to manage the following functionalities ..." alt="" coords="2953,321,3109,346"/>
+<area shape="poly" id="edge34_Node000004_Node000032" title=" " alt="" coords="1964,252,2140,255,2382,264,2660,282,2940,311,2982,318,2981,323,2940,316,2659,287,2382,270,2140,261,1964,257"/>
+<area shape="rect" id="Node000033" href="$stm32f4xx__hal__rcc__ex_8c.html" title="Extension RCC HAL module driver. This file provides firmware functions to manage the following functi..." alt="" coords="3133,321,3312,346"/>
+<area shape="poly" id="edge35_Node000004_Node000033" title=" " alt="" coords="1964,251,2166,254,2453,263,2785,280,2955,294,3122,311,3169,318,3168,323,3121,316,2955,299,2784,286,2453,268,2166,259,1964,257"/>
+<area shape="rect" id="Node000034" href="$stm32f4xx__hal__uart_8c.html" title="UART HAL module driver. This file provides firmware functions to manage the following functionalities..." alt="" coords="3336,321,3499,346"/>
+<area shape="poly" id="edge36_Node000004_Node000034" title=" " alt="" coords="1963,253,2641,272,3035,289,3200,299,3324,311,3368,318,3367,323,3324,316,3199,305,3035,294,2641,277,1963,258"/>
+<area shape="rect" id="Node000006" href="$aht30__driver__ports_8c.html" title=" " alt="" coords="5,401,160,427"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="345,349,128,404,127,399,343,344"/>
+<area shape="rect" id="Node000007" href="$gpio_8h.html" title="This file contains all the function prototypes for the gpio.c file." alt="" coords="185,401,247,427"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="354,354,243,404,240,399,352,349"/>
+<area shape="rect" id="Node000009" href="$main_8c.html" title=": Main program body" alt="" coords="232,475,299,500"/>
+<area shape="poly" id="edge12_Node000005_Node000009" title=" " alt="" coords="364,356,337,378,313,403,288,441,272,475,268,473,284,439,309,400,334,374,360,352"/>
+<area shape="rect" id="Node000010" href="$i2c_8h.html" title="This file contains all the function prototypes for the i2c.c file." alt="" coords="323,401,376,427"/>
+<area shape="poly" id="edge9_Node000005_Node000010" title=" " alt="" coords="381,359,358,402,353,400,376,357"/>
+<area shape="rect" id="Node000012" href="$soft__i2c__port__stm32_8h.html" title=" " alt="" coords="491,401,656,427"/>
+<area shape="poly" id="edge13_Node000005_Node000012" title=" " alt="" coords="431,349,548,399,546,404,429,354"/>
+<area shape="rect" id="Node000013" href="$stm32f4xx__hal__msp_8c.html" title="This file provides code for the MSP Initialization and de&#45;Initialization codes." alt="" coords="680,401,845,427"/>
+<area shape="poly" id="edge14_Node000005_Node000013" title=" " alt="" coords="429,348,437,351,564,381,680,400,680,405,563,386,435,356,428,353"/>
+<area shape="rect" id="Node000014" href="$stm32f4xx__it_8c.html" title="Interrupt Service Routines." alt="" coords="870,401,989,427"/>
+<area shape="poly" id="edge15_Node000005_Node000014" title=" " alt="" coords="428,348,437,351,553,374,645,383,739,387,858,399,870,400,869,406,857,404,738,392,645,388,552,380,435,356,426,353"/>
+<area shape="rect" id="Node000015" href="$usart_8h.html" title="This file contains all the function prototypes for the usart.c file." alt="" coords="400,401,467,427"/>
+<area shape="poly" id="edge16_Node000005_Node000015" title=" " alt="" coords="406,357,429,400,425,402,401,359"/>
+<area shape="rect" id="Node000008" href="$gpio_8c.html" title="This file provides code for the configuration of all used GPIO pins." alt="" coords="147,475,208,500"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="205,440,186,476,181,473,201,438"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="234,437,260,473,255,476,230,440"/>
+<area shape="poly" id="edge11_Node000010_Node000009" title=" " alt="" coords="327,438,281,476,277,472,324,434"/>
+<area shape="rect" id="Node000011" href="$i2c_8c.html" title="This file provides code for the configuration of the I2C instances." alt="" coords="323,475,375,500"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="352,440,352,475,347,475,347,440"/>
+<area shape="poly" id="edge19_Node000015_Node000009" title=" " alt="" coords="395,434,294,477,292,472,393,430"/>
+<area shape="rect" id="Node000016" href="$aht30__driver__test_8c.html" title="UART&#45;based harness that periodically reads the AHT30 sensor and outputs the measurements for manual v..." alt="" coords="400,475,547,500"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="449,438,469,473,465,476,444,440"/>
+<area shape="rect" id="Node000017" href="$debug__driver_8c.html" title=" " alt="" coords="571,475,688,500"/>
+<area shape="poly" id="edge18_Node000015_Node000017" title=" " alt="" coords="478,429,598,472,596,477,477,434"/>
+<area shape="rect" id="Node000018" href="$usart_8c.html" title="This file provides code for the configuration of the USART instances." alt="" coords="712,475,779,500"/>
+<area shape="poly" id="edge20_Node000015_Node000018" title=" " alt="" coords="481,424,701,472,712,475,711,480,699,477,479,430"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Debug Control Functions" name="Debug Control Functions">
+<area shape="rect" id="Node000001" title="Functions that access the Debug Control Block." alt="" coords="169,13,351,38"/>
+<area shape="rect" id="Node000003" href="$group__CMSIS__Core__DIBFunctions.html" title="Functions that access the Debug Identification Block." alt="" coords="399,5,552,45"/>
+<area shape="rect" id="Node000002" href="$group__CMSIS__Core__SAUFunctions.html" title="Functions that configure the SAU." alt="" coords="5,13,121,38"/>
+</map>

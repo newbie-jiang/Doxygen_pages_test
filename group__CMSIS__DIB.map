@@ -1,0 +1,5 @@
+<map id="Debug Identification Block" name="Debug Identification Block">
+<area shape="rect" id="Node000002" href="$group__CMSIS__DCB.html" title="Type definitions for the Debug Control Block Registers." alt="" coords="5,13,160,38"/>
+<area shape="rect" id="Node000001" title="Type definitions for the Debug Identification Block Registers." alt="" coords="208,5,361,45"/>
+<area shape="rect" id="Node000003" href="$group__CMSIS__core__bitfield.html" title="Macros for use with bit field definitions (xxx_Pos, xxx_Msk)." alt="" coords="409,5,568,45"/>
+</map>

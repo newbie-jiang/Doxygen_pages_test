@@ -1,0 +1,19 @@
+<map id="aht30_driver_config.h" name="aht30_driver_config.h">
+<area shape="rect" id="Node000001" title="Build&#45;time configuration switches for the AHT30 driver." alt="" coords="169,5,331,31"/>
+<area shape="rect" id="Node000002" href="$aht30__driver_8h.html" title="High&#45;level driver for the AHT30 temperature and humidity sensor." alt="" coords="113,79,227,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="229,42,185,80,181,76,225,38"/>
+<area shape="rect" id="Node000007" href="$aht30__driver__ports_8h.html" title=" " alt="" coords="252,79,408,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="275,38,319,76,315,80,271,42"/>
+<area shape="rect" id="Node000003" href="$aht30__driver_8c.html" title=" " alt="" coords="178,152,293,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="192,113,227,150,223,154,188,116"/>
+<area shape="rect" id="Node000004" href="$aht30__driver__test_8h.html" title=" " alt="" coords="5,152,153,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="146,115,96,154,93,150,143,110"/>
+<area shape="rect" id="Node000005" href="$aht30__driver__test_8c.html" title="UART&#45;based harness that periodically reads the AHT30 sensor and outputs the measurements for manual v..." alt="" coords="197,225,343,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="124,180,240,223,238,228,122,185"/>
+<area shape="rect" id="Node000006" href="$main_8c.html" title=": Main program body" alt="" coords="46,225,113,251"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="82,191,82,225,77,225,77,191"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="305,114,252,154,249,150,302,110"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="327,119,307,178,280,227,275,224,302,176,322,117"/>
+<area shape="rect" id="Node000008" href="$aht30__driver__ports_8c.html" title=" " alt="" coords="367,152,522,177"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="361,109,427,150,425,154,358,113"/>
+</map>

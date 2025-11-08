@@ -1,0 +1,10 @@
+<map id="core_cm35p.h" name="core_cm35p.h">
+<area shape="rect" id="Node000001" title="CMSIS Cortex&#45;M35P Core Peripheral Access Layer Header File." alt="" coords="29,5,142,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="77,152,148,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,33,41,47,21,64,9,83,8,93,12,103,35,128,65,146,63,150,32,132,7,105,3,93,4,81,17,60,38,42,60,29"/>
+<area shape="rect" id="Node000003" href="$cmsis__version_8h.html" title="CMSIS Core(M) Version definitions." alt="" coords="22,79,149,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="88,31,88,65,83,65,83,31"/>
+<area shape="rect" id="Node000004" href="$cmsis__compiler_8h.html" title="CMSIS compiler generic header file." alt="" coords="173,79,308,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="112,28,204,70,202,75,109,33"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="221,106,147,147,144,143,218,102"/>
+</map>

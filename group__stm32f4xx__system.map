@@ -1,0 +1,16 @@
+<map id="Stm32f4xx_system" name="Stm32f4xx_system">
+<area shape="rect" id="Node000002" href="$group__CMSIS.html" title=" " alt="" coords="5,351,68,377"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="116,351,264,377"/>
+<area shape="rect" id="Node000012" href="$group__STM32F4xx__System__Exported__Constants.html" title=" " alt="" coords="312,5,531,45"/>
+<area shape="rect" id="Node000014" href="$group__STM32F4xx__System__Exported__Functions.html" title=" " alt="" coords="312,69,531,109"/>
+<area shape="rect" id="Node000013" href="$group__STM32F4xx__System__Exported__Macros.html" title=" " alt="" coords="312,133,531,173"/>
+<area shape="rect" id="Node000011" href="$group__STM32F4xx__System__Exported__types.html" title=" " alt="" coords="312,197,531,237"/>
+<area shape="rect" id="Node000010" href="$group__STM32F4xx__System__Includes.html" title="Define to prevent recursive inclusion." alt="" coords="314,262,529,287"/>
+<area shape="rect" id="Node000005" href="$group__STM32F4xx__System__Private__Defines.html" title=" " alt="" coords="318,312,525,352"/>
+<area shape="rect" id="Node000008" href="$group__STM32F4xx__System__Private__FunctionPrototypes.html" title=" " alt="" coords="318,376,525,416"/>
+<area shape="rect" id="Node000009" href="$group__STM32F4xx__System__Private__Functions.html" title=" " alt="" coords="318,440,525,480"/>
+<area shape="rect" id="Node000003" href="$group__STM32F4xx__System__Private__Includes.html" title=" " alt="" coords="318,504,525,544"/>
+<area shape="rect" id="Node000006" href="$group__STM32F4xx__System__Private__Macros.html" title=" " alt="" coords="318,568,525,608"/>
+<area shape="rect" id="Node000004" href="$group__STM32F4xx__System__Private__TypesDefinitions.html" title=" " alt="" coords="318,632,525,672"/>
+<area shape="rect" id="Node000007" href="$group__STM32F4xx__System__Private__Variables.html" title=" " alt="" coords="318,696,525,736"/>
+</map>

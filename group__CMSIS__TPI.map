@@ -1,0 +1,6 @@
+<map id="Trace Port Interface (TPI)" name="Trace Port Interface (TPI)">
+<area shape="rect" id="Node000002" href="$group__CMSIS__DWT.html" title="Type definitions for the Data Watchpoint and Trace (DWT)" alt="" coords="11,5,170,45"/>
+<area shape="rect" id="Node000001" title="Type definitions for the Trace Port Interface (TPI)" alt="" coords="224,37,372,77"/>
+<area shape="rect" id="Node000004" href="$group__CMSIS__FPU.html" title="Type definitions for the Floating Point Unit (FPU)" alt="" coords="420,37,563,77"/>
+<area shape="rect" id="Node000003" href="$group__STL__Type.html" title="Type definitions for the Software Test Library Observation Registerss (STL)" alt="" coords="5,69,176,109"/>
+</map>

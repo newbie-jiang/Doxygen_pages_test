@@ -1,0 +1,16 @@
+<map id="stm32f4xx_hal_flash.h" name="stm32f4xx_hal_flash.h">
+<area shape="rect" id="Node000001" title="Header file of FLASH HAL module." alt="" coords="215,5,385,31"/>
+<area shape="rect" id="Node000002" href="$stm32f4xx__hal__def_8h.html" title="This file contains HAL common defines, enumeration, macros and structures definitions." alt="" coords="154,167,313,192"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="259,33,223,51,207,64,194,80,189,99,193,118,203,138,215,155,211,158,198,140,188,120,184,98,190,77,203,60,220,47,257,28"/>
+<area shape="rect" id="Node000006" href="$stm32f4xx__hal__flash__ex_8h.html" title="Header file of FLASH HAL Extension module." alt="" coords="204,86,396,111"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="303,31,303,72,297,72,297,31"/>
+<area shape="rect" id="Node000007" href="$stm32f4xx__hal__flash__ramfunc_8h.html" title="Header file of FLASH RAMFUNC driver." alt="" coords="420,79,577,119"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="330,28,439,71,437,76,328,33"/>
+<area shape="rect" id="Node000003" href="$stm32f4xx_8h.html" title="CMSIS STM32F4xx Device Peripheral Access Layer Header File." alt="" coords="5,240,109,265"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="206,194,100,237,98,232,204,190"/>
+<area shape="rect" id="Node000004" href="$stm32__hal__legacy_8h.html" title="This file contains aliases definition for the STM32Cube HAL constants macros and functions maintained..." alt="" coords="133,240,333,265"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="236,192,236,226,231,226,231,192"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="357,240,432,265"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="260,190,357,232,355,237,258,194"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="292,113,254,158,250,155,288,110"/>
+</map>

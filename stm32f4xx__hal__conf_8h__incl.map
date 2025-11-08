@@ -1,0 +1,56 @@
+<map id="stm32f4xx_hal_conf.h" name="stm32f4xx_hal_conf.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="871,5,1036,31"/>
+<area shape="rect" id="Node000002" href="$stm32f4xx__hal__rcc_8h.html" title="Header file of RCC HAL module." alt="" coords="37,79,195,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="871,29,209,85,208,80,870,24"/>
+<area shape="rect" id="Node000008" href="$stm32f4xx__hal__gpio_8h.html" title="Header file of GPIO HAL module." alt="" coords="293,79,459,104"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="871,32,473,81,473,76,870,27"/>
+<area shape="rect" id="Node000010" href="$stm32f4xx__hal__exti_8h.html" title="Header file of EXTI HAL module." alt="" coords="495,159,657,185"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="871,25,822,31,768,42,714,58,663,81,642,96,623,113,593,149,589,146,619,110,638,91,660,76,712,53,767,37,821,26,870,20"/>
+<area shape="rect" id="Node000011" href="$stm32f4xx__hal__dma_8h.html" title="Header file of DMA HAL module." alt="" coords="673,79,839,104"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="923,33,802,76,800,71,921,28"/>
+<area shape="rect" id="Node000013" href="$stm32f4xx__hal__cortex_8h.html" title="Header file of CORTEX HAL module." alt="" coords="864,79,1043,104"/>
+<area shape="poly" id="edge18_Node000001_Node000013" title=" " alt="" coords="956,31,956,65,951,65,951,31"/>
+<area shape="rect" id="Node000014" href="$stm32f4xx__hal__flash_8h.html" title="Header file of FLASH HAL module." alt="" coords="1067,79,1237,104"/>
+<area shape="poly" id="edge20_Node000001_Node000014" title=" " alt="" coords="986,28,1108,71,1106,76,984,33"/>
+<area shape="rect" id="Node000017" href="$stm32f4xx__hal__i2c_8h.html" title="Header file of I2C HAL module." alt="" coords="1381,79,1539,104"/>
+<area shape="poly" id="edge25_Node000001_Node000017" title=" " alt="" coords="1035,28,1368,74,1367,80,1034,33"/>
+<area shape="rect" id="Node000019" href="$stm32f4xx__hal__pwr_8h.html" title="Header file of PWR HAL module." alt="" coords="1635,79,1797,104"/>
+<area shape="poly" id="edge28_Node000001_Node000019" title=" " alt="" coords="1036,24,1622,79,1621,84,1036,30"/>
+<area shape="rect" id="Node000021" href="$stm32f4xx__hal__uart_8h.html" title="Header file of UART HAL module." alt="" coords="1858,79,2022,104"/>
+<area shape="poly" id="edge32_Node000001_Node000021" title=" " alt="" coords="1036,22,1810,76,1844,79,1844,84,1809,81,1036,27"/>
+<area shape="rect" id="Node000003" href="$stm32f4xx__hal__def_8h.html" title="This file contains HAL common defines, enumeration, macros and structures definitions." alt="" coords="815,240,974,265"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="78,107,43,125,28,138,16,153,8,173,10,181,15,190,30,200,54,208,129,223,229,233,346,241,595,248,801,249,801,255,595,254,346,246,229,239,128,228,53,213,27,204,12,194,5,183,3,173,11,151,24,134,40,120,76,102"/>
+<area shape="rect" id="Node000007" href="$stm32f4xx__hal__rcc__ex_8h.html" title="Header file of RCC HAL Extension module." alt="" coords="26,159,206,185"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="119,104,119,145,113,145,113,104"/>
+<area shape="rect" id="Node000004" href="$stm32f4xx_8h.html" title="CMSIS STM32F4xx Device Peripheral Access Layer Header File." alt="" coords="667,313,771,339"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="867,268,761,310,759,306,865,263"/>
+<area shape="rect" id="Node000005" href="$stm32__hal__legacy_8h.html" title="This file contains aliases definition for the STM32Cube HAL constants macros and functions maintained..." alt="" coords="795,313,995,339"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="897,266,897,300,892,300,892,266"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="1019,313,1093,339"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="922,263,1018,305,1016,310,920,268"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="178,182,226,189,542,223,802,243,802,248,542,228,225,195,177,187"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="336,107,300,125,284,138,272,153,264,173,266,181,271,190,296,203,344,214,487,231,653,241,801,247,801,252,653,246,486,236,344,219,295,208,268,194,261,183,259,173,267,151,280,134,297,120,333,102"/>
+<area shape="rect" id="Node000009" href="$stm32f4xx__hal__gpio__ex_8h.html" title="Header file of GPIO HAL Extension module." alt="" coords="281,159,471,185"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="379,104,379,145,373,145,373,104"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="440,182,483,189,802,236,801,241,482,195,439,187"/>
+<area shape="poly" id="edge13_Node000010_Node000003" title=" " alt="" coords="623,182,836,234,835,239,622,187"/>
+<area shape="poly" id="edge15_Node000011_Node000003" title=" " alt="" coords="748,106,735,124,723,146,717,169,719,180,724,190,739,208,759,221,803,239,801,244,756,226,736,212,719,194,714,182,712,169,718,144,730,121,744,102"/>
+<area shape="rect" id="Node000012" href="$stm32f4xx__hal__dma__ex_8h.html" title="Header file of DMA HAL extension module." alt="" coords="733,159,923,185"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="769,102,810,147,806,151,765,106"/>
+<area shape="poly" id="edge17_Node000012_Node000003" title=" " alt="" coords="840,183,878,228,874,231,836,187"/>
+<area shape="poly" id="edge19_Node000013_Node000003" title=" " alt="" coords="956,104,951,144,939,193,916,231,911,228,934,191,946,143,950,104"/>
+<area shape="poly" id="edge21_Node000014_Node000003" title=" " alt="" coords="1129,106,1039,154,975,196,922,234,919,230,972,191,1036,150,1127,102"/>
+<area shape="rect" id="Node000015" href="$stm32f4xx__hal__flash__ex_8h.html" title="Header file of FLASH HAL Extension module." alt="" coords="1049,159,1241,185"/>
+<area shape="poly" id="edge22_Node000014_Node000015" title=" " alt="" coords="1154,104,1150,146,1145,145,1148,104"/>
+<area shape="rect" id="Node000016" href="$stm32f4xx__hal__flash__ramfunc_8h.html" title="Header file of FLASH RAMFUNC driver." alt="" coords="1265,152,1423,192"/>
+<area shape="poly" id="edge24_Node000014_Node000016" title=" " alt="" coords="1181,102,1286,144,1284,149,1179,106"/>
+<area shape="poly" id="edge23_Node000015_Node000003" title=" " alt="" coords="1110,187,945,238,943,233,1108,182"/>
+<area shape="poly" id="edge26_Node000017_Node000003" title=" " alt="" coords="1464,105,1460,148,1452,173,1436,194,1413,205,1372,214,1254,230,988,249,988,244,1253,225,1371,209,1411,200,1433,190,1447,171,1455,147,1458,104"/>
+<area shape="rect" id="Node000018" href="$stm32f4xx__hal__i2c__ex_8h.html" title="Header file of I2C HAL Extension module." alt="" coords="1498,159,1678,185"/>
+<area shape="poly" id="edge27_Node000017_Node000018" title=" " alt="" coords="1480,102,1559,150,1556,154,1478,106"/>
+<area shape="poly" id="edge29_Node000019_Node000003" title=" " alt="" coords="1720,104,1717,148,1708,173,1692,194,1654,210,1587,222,1394,239,1174,249,988,253,988,248,1174,244,1394,234,1586,217,1653,205,1689,190,1704,171,1711,147,1714,104"/>
+<area shape="rect" id="Node000020" href="$stm32f4xx__hal__pwr__ex_8h.html" title="Header file of PWR HAL Extension module." alt="" coords="1754,159,1939,185"/>
+<area shape="poly" id="edge30_Node000019_Node000020" title=" " alt="" coords="1737,102,1817,150,1814,154,1734,106"/>
+<area shape="poly" id="edge31_Node000020_Node000003" title=" " alt="" coords="1785,187,1735,195,1526,216,1318,232,988,250,988,245,1318,227,1526,211,1734,189,1784,182"/>
+<area shape="poly" id="edge33_Node000021_Node000003" title=" " alt="" coords="1949,103,1958,122,1964,146,1965,172,1954,194,1939,201,1912,207,1823,218,1552,234,1240,246,988,252,988,247,1240,241,1552,229,1823,212,1911,202,1938,196,1950,190,1960,171,1959,147,1953,124,1944,105"/>
+</map>

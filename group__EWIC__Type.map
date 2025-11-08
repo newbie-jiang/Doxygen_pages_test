@@ -1,0 +1,5 @@
+<map id="External Wakeup Interrupt Controller Registers" name="External Wakeup Interrupt Controller Registers">
+<area shape="rect" id="Node000001" title="Type definitions for the External Wakeup Interrupt Controller Registers (EWIC)" alt="" coords="207,5,397,45"/>
+<area shape="rect" id="Node000003" href="$group__ErrBnk__Type.html" title="Type definitions for the Error Banking Registers (ERRBNK)" alt="" coords="445,5,660,45"/>
+<area shape="rect" id="Node000002" href="$group__PwrModCtl__Type.html" title="Type definitions for the Power Mode Control Registers (PWRMODCTL)" alt="" coords="5,5,159,45"/>
+</map>

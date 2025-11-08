@@ -1,0 +1,13 @@
+<map id="I2C_HandleTypeDef" name="I2C_HandleTypeDef">
+<area shape="rect" id="Node000001" title=" " alt="" coords="119,196,269,221"/>
+<area shape="rect" id="Node000002" href="$structI2C__TypeDef.html" title="Inter&#45;integrated Circuit Interface." alt="" coords="5,93,108,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,126,130,170,171,194,168,198,127,174,76,131"/>
+<area shape="rect" id="Node000003" href="$structI2C__InitTypeDef.html" title=" " alt="" coords="132,93,256,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,133,197,196,191,196,191,133"/>
+<area shape="rect" id="Node000004" href="$struct____DMA__HandleTypeDef.html" title="DMA handle Structure definition." alt="" coords="281,93,454,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="337,128,215,198,212,194,334,123"/>
+<area shape="rect" id="Node000005" href="$structDMA__Stream__TypeDef.html" title="DMA Controller." alt="" coords="197,5,364,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="304,38,357,91,353,95,300,42"/>
+<area shape="rect" id="Node000006" href="$structDMA__InitTypeDef.html" title="DMA Configuration Structure definition." alt="" coords="388,5,523,31"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="436,42,381,95,378,91,432,38"/>
+</map>

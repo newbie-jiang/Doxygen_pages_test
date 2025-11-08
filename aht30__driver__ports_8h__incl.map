@@ -1,0 +1,9 @@
+<map id="aht30_driver_ports.h" name="aht30_driver_ports.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="62,5,218,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,80,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,33,71,72,68,68,123,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="105,79,175,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="143,31,143,65,137,65,137,31"/>
+<area shape="rect" id="Node000004" href="$aht30__driver__config_8h.html" title="Build&#45;time configuration switches for the AHT30 driver." alt="" coords="200,79,363,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="164,28,247,70,245,75,162,33"/>
+</map>

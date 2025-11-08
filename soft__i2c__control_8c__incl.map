@@ -1,0 +1,17 @@
+<map id="soft_i2c_control.c" name="soft_i2c_control.c">
+<area shape="rect" id="Node000001" title=" " alt="" coords="258,5,393,31"/>
+<area shape="rect" id="Node000002" href="$soft__i2c__control_8h.html" title=" " alt="" coords="128,79,264,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="306,33,231,74,228,69,303,28"/>
+<area shape="rect" id="Node000006" href="$soft__i2c__control__ports_8h.html" title=" " alt="" coords="261,152,437,177"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="330,31,348,138,343,139,325,32"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="363,79,434,104"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="339,29,379,67,375,71,336,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,152,80,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="172,106,81,149,79,144,170,102"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="198,225,269,251"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="181,106,165,120,150,138,142,157,145,176,165,200,191,217,188,222,161,204,140,178,137,156,146,135,161,117,178,102"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="155,152,237,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="199,104,199,138,193,138,193,104"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="222,102,313,144,311,149,220,106"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="332,180,265,220,263,216,329,175"/>
+</map>
